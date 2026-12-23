@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg"><img alt="HUNG (chanhung2485) — Just a guy who loves vibecoding, An Giang Province, Viet Nam" src="profile/cards/header-light.svg" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg"><img alt="vchhung (chanhung2485) — Just a guy who loves vibecoding, An Giang Province, Viet Nam" src="profile/cards/header-light.svg" width="100%"></picture>
 </p>
 
 <p align="center">
