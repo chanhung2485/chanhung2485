@@ -1,0 +1,120 @@
+{
+  "username": "chanhung2485",
+  "shortName": "HUNG",
+  "role": "Just a guy who loves vibecoding",
+  "location": "An Giang Province, Viet Nam",
+  "avatar": "avatar.jpg",
+  "avatarCrop": null,
+  "about": [
+    {
+      "message": "feat(profile): build animated square-grid SVG README cards",
+      "date": "today"
+    },
+    {
+      "message": "chore(learn): dig into zero-dependency Node.js & SVG motion",
+      "date": "this week"
+    },
+    {
+      "message": "feat(hoantienganma): ship Shopee cashback & price tracker",
+      "date": "last month"
+    },
+    {
+      "message": "init: first commit on GitHub",
+      "date": "2023"
+    }
+  ],
+  "stack": [
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS", "icon": "css" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "Vite", "icon": "vite" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Supabase", "icon": "supabase" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "VS Code", "icon": "vscode" }
+  ],
+  "projects": [
+    {
+      "name": "hoantienganma",
+      "url": "https://github.com/chanhung2485/hoantienganma",
+      "description": "Zero-dependency Node.js cashback, deal-hunter and Shopee price-history platform.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "tags": ["nodejs", "ssr", "zero-dep"]
+    },
+    {
+      "name": "chanhung2485",
+      "url": "https://github.com/chanhung2485/chanhung2485",
+      "description": "Animated square-grid GitHub profile README rendered as pure SVG and CSS cards.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "tags": ["svg", "css-keyframes", "actions"]
+    },
+    {
+      "name": "None",
+      "url": "https://github.com/chanhung2485?tab=repositories",
+      "description": "None",
+      "language": "None",
+      "languageColor": "#8b949e",
+      "tags": []
+    },
+    {
+      "name": "None",
+      "url": "https://github.com/chanhung2485?tab=repositories",
+      "description": "None",
+      "language": "None",
+      "languageColor": "#8b949e",
+      "tags": []
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@vchhung",
+      "url": "https://instagram.com/vchhung",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@chanhung2485",
+      "url": "https://github.com/chanhung2485",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "Coming Soon",
+      "url": "https://github.com/chanhung2485",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "chanhung4531@gmail.com",
+      "url": "mailto:chanhung4531@gmail.com",
+      "icon": "email"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondaryText": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondaryText": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
