@@ -486,6 +486,7 @@ text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Conso
       <rect class="cal-sq wc52" x="868" y="118" width="13" height="13" rx="2.8" fill="#24100F"/>
       <rect class="cal-sq wc52" x="868" y="134" width="13" height="13" rx="2.8" fill="#9A1218"/>
       <rect class="cal-sq wc52" x="868" y="150" width="13" height="13" rx="2.8" fill="#FF5A5E"/>
+      <rect class="cal-sq wc52" x="868" y="166" width="13" height="13" rx="2.8" fill="#24100F"/>
       <rect class="st-sq st0" x="867.5" y="133.5" width="14" height="14" rx="3" fill="#FF5A5E" stroke="#FFF1EE" stroke-width="1.4"/>
       <rect class="st-sq st1" x="867.5" y="149.5" width="14" height="14" rx="3" fill="#FF5A5E" stroke="#FFF1EE" stroke-width="1.4"/>
     </g>
@@ -504,7 +505,7 @@ text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Conso
     <g class="stat-blk">
       <text x="936" y="88" font-size="11" letter-spacing="1" fill="#A98F8B">TOTAL CONTRIBUTIONS</text>
       <text class="bold" x="936" y="114" font-size="22" fill="#FBF3EC">9</text>
-      <text x="1244" y="112" text-anchor="end" font-size="11.5" fill="#A98F8B">Dec 21, 2025 - Dec 24, 2026</text>
+      <text x="1244" y="112" text-anchor="end" font-size="11.5" fill="#A98F8B">Dec 21, 2025 - Dec 25, 2026</text>
 
       <line x1="936" y1="128" x2="1244" y2="128" stroke="#2E1A1C" stroke-width="1"/>
 
